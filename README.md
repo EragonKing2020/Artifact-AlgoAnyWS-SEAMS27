@@ -17,3 +17,5 @@ Then copy the url to access the Jupyter instance that is launched inside the con
 When inside the Jupyter instance, open `00-main.ipynb` and follow what is indicated.
 
 The container needs an internet connexion to use Gurobi, due to the license. If you want to run some experiments, skip thoses with gurobi.
+
+When you are done with Jupyter and the Docker container, do not forget to exit properly and kill the container (Ctrl-c in the terminal is used to stop the container (but can be run again using `docker run -i <name or hash of the container>`), `docker rm <name or hash of the container>` is used to totaly delete the container).
