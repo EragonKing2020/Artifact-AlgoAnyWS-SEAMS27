@@ -44,7 +44,6 @@ ADD ./container_elements/MZModels MZModels/
 ADD ./container_elements/PaperResults Results/PaperResults/
 # Python script and notebooks to launch the expes
 ADD ./container_elements/expeDocker.py .
-ADD ./container_elements/traitementDocker.ipynb .
 ADD ./container_elements/00-main.ipynb .
 ADD ./container_elements/01-figuresPaper.ipynb .
 ADD ./container_elements/02-expesFromScratch.ipynb .
